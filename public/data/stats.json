@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:30:25.711Z",
+  "generatedAt": "2026-12-29T14:36:28.772Z",
   "user": {
     "repos": 60,
     "publicRepos": 60,
@@ -8,76 +8,76 @@
     "followers": 5,
     "following": 1
   },
-  "linesOfCode": 544026,
+  "linesOfCode": 767895,
   "languages": [
+    {
+      "name": "HTML",
+      "bytes": 13711527,
+      "lines": 326465,
+      "percent": 50.6,
+      "color": "#e34c26"
+    },
     {
       "name": "Python",
       "bytes": 10897802,
       "lines": 363260,
-      "percent": 61.6,
+      "percent": 40.2,
       "color": "#3572A5"
-    },
-    {
-      "name": "HTML",
-      "bytes": 4309044,
-      "lines": 102596,
-      "percent": 24.3,
-      "color": "#e34c26"
     },
     {
       "name": "JavaScript",
       "bytes": 816388,
       "lines": 24739,
-      "percent": 4.6,
+      "percent": 3,
       "color": "#f1e05a"
     },
     {
       "name": "Go",
       "bytes": 565479,
       "lines": 18849,
-      "percent": 3.2,
+      "percent": 2.1,
       "color": "#00ADD8"
     },
     {
       "name": "TypeScript",
       "bytes": 398771,
       "lines": 12084,
-      "percent": 2.3,
+      "percent": 1.5,
       "color": "#3178c6"
     },
     {
       "name": "Vue",
       "bytes": 274720,
       "lines": 8080,
-      "percent": 1.6,
+      "percent": 1,
       "color": "#41b883"
     },
     {
       "name": "CSS",
       "bytes": 217454,
       "lines": 7766,
-      "percent": 1.2,
+      "percent": 0.8,
       "color": "#563d7c"
     },
     {
       "name": "Shell",
       "bytes": 96726,
       "lines": 3455,
-      "percent": 0.5,
+      "percent": 0.4,
       "color": "#89e051"
     },
     {
       "name": "Rust",
       "bytes": 70574,
       "lines": 2076,
-      "percent": 0.4,
+      "percent": 0.3,
       "color": "#dea584"
     },
     {
       "name": "Astro",
       "bytes": 40373,
       "lines": 1121,
-      "percent": 0.2,
+      "percent": 0.1,
       "color": "#ff5a03"
     }
   ],
