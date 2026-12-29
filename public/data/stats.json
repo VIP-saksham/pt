@@ -1,83 +1,83 @@
 {
-  "generatedAt": "2026-12-28T15:39:35.255Z",
+  "generatedAt": "2026-12-29T01:30:25.711Z",
   "user": {
-    "repos": 59,
-    "publicRepos": 59,
+    "repos": 60,
+    "publicRepos": 60,
     "stars": 5,
     "forks": 5,
     "followers": 5,
     "following": 1
   },
-  "linesOfCode": 459048,
+  "linesOfCode": 544026,
   "languages": [
     {
       "name": "Python",
       "bytes": 10897802,
       "lines": 363260,
-      "percent": 77.1,
+      "percent": 61.6,
       "color": "#3572A5"
+    },
+    {
+      "name": "HTML",
+      "bytes": 4309044,
+      "lines": 102596,
+      "percent": 24.3,
+      "color": "#e34c26"
     },
     {
       "name": "JavaScript",
       "bytes": 816388,
       "lines": 24739,
-      "percent": 5.8,
+      "percent": 4.6,
       "color": "#f1e05a"
-    },
-    {
-      "name": "HTML",
-      "bytes": 739974,
-      "lines": 17618,
-      "percent": 5.2,
-      "color": "#e34c26"
     },
     {
       "name": "Go",
       "bytes": 565479,
       "lines": 18849,
-      "percent": 4,
+      "percent": 3.2,
       "color": "#00ADD8"
     },
     {
       "name": "TypeScript",
       "bytes": 398771,
       "lines": 12084,
-      "percent": 2.8,
+      "percent": 2.3,
       "color": "#3178c6"
     },
     {
       "name": "Vue",
       "bytes": 274720,
       "lines": 8080,
-      "percent": 1.9,
+      "percent": 1.6,
       "color": "#41b883"
     },
     {
       "name": "CSS",
       "bytes": 217454,
       "lines": 7766,
-      "percent": 1.5,
+      "percent": 1.2,
       "color": "#563d7c"
     },
     {
       "name": "Shell",
       "bytes": 96726,
       "lines": 3455,
-      "percent": 0.7,
+      "percent": 0.5,
       "color": "#89e051"
     },
     {
       "name": "Rust",
       "bytes": 70574,
       "lines": 2076,
-      "percent": 0.5,
+      "percent": 0.4,
       "color": "#dea584"
     },
     {
       "name": "Astro",
       "bytes": 40373,
       "lines": 1121,
-      "percent": 0.3,
+      "percent": 0.2,
       "color": "#ff5a03"
     }
   ],
@@ -110,6 +110,15 @@
       "description": ""
     },
     {
+      "name": "rpg-game",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "language": "HTML",
+      "url": "https://github.com/VIP-saksham/rpg-game",
+      "description": ""
+    },
+    {
       "name": "LUMENDRIFT",
       "stars": 0,
       "forks": 0,
@@ -126,18 +135,18 @@
       "language": null,
       "url": "https://github.com/VIP-saksham/volterra",
       "description": ""
-    },
-    {
-      "name": "pt",
-      "stars": 0,
-      "forks": 0,
-      "issues": 8,
-      "language": "Vue",
-      "url": "https://github.com/VIP-saksham/pt",
-      "description": ""
     }
   ],
   "repos": {
+    "rpg-game": {
+      "name": "rpg-game",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "language": "HTML",
+      "url": "https://github.com/VIP-saksham/rpg-game",
+      "description": ""
+    },
     "lumendrift": {
       "name": "LUMENDRIFT",
       "stars": 0,
